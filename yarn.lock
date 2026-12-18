@@ -3352,16 +3352,16 @@ plantuml-encoder@^1.4.0:
   integrity sha512-sxMwpDw/ySY1WB2CE3+IdMuEcWibJ72DDOsXLkSmEaSzwEUaYBT6DWgOfBiHGCux4q433X6+OEFWjlVqp7gL6g==
 
 playwright-chromium@^1.34.3:
-  version "1.34.3"
-  resolved "https://registry.yarnpkg.com/playwright-chromium/-/playwright-chromium-1.34.3.tgz#0771f426c6dca52f7561c342fd380415261fb855"
-  integrity sha512-iAvJ7Ab72vRGMab+j2UEqD4xhHf6CzGGntTHeeApsHD/qVDmQUgSE2iKmVeZsNyXMyqrcx83fGsohfq1va01og==
+  version "1.66.1"
+  resolved "https://registry.yarnpkg.com/playwright-chromium/-/playwright-chromium-1.66.1.tgz#3a4dd7609c9289bb837480164b59d864f5a918ef"
+  integrity sha512-PEeU0lLZ7W/Ii6rPrQbi1z5ry0SCAEpoPMGDBoy8eIXnAAj3s+IO0coGFMG4KXw8JXl5jftBPrthC3tc26wRKA==
   dependencies:
-    playwright-core "1.34.3"
+    playwright-core "1.66.1"
 
-playwright-core@1.34.3:
-  version "1.34.3"
-  resolved "https://registry.yarnpkg.com/playwright-core/-/playwright-core-1.34.3.tgz#bc906ea1b26bb66116ce329436ee59ba2e78fe9f"
-  integrity sha512-2pWd6G7OHKemc5x1r1rp8aQcpvDh7goMBZlJv6Co5vCNLVcQJdhxRL09SGaY6HcyHH9aT4tiynZabMofVasBYw==
+playwright-core@1.66.1:
+  version "1.66.1"
+  resolved "https://registry.yarnpkg.com/playwright-core/-/playwright-core-1.66.1.tgz#4517860d083771a4db40385c87cdf79653671a97"
+  integrity sha512-lP5efAl+gYWinAxY57w9Nmrx84KG5xTxwNkMp+wygEFVXHLLjSIoVqRqW0DgJlLcTdr4qOKjyiyMb3tLHxJBAg==
 
 popmotion@^11.0.5:
   version "11.0.5"
